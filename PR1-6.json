@@ -1,0 +1,66 @@
+{
+  "transmitters": [
+    {
+      "lat": 35.3819,
+      "lon": 33.8799,
+      "height": 719.0,
+      "freq": 87.8e6
+    },
+    {
+      "lat": 35.3195,
+      "lon": 33.1613,
+      "height": 1939.0,
+      "freq": 97.2e6
+    },
+    {
+      "lat": 34.9373,
+      "lon": 32.8632,
+      "height": 1106.0,
+      "freq": 101.4e6
+    }
+  ],
+  "sdr_position": {
+    "lat": 35.1,
+    "lon": 33.8,
+    "height": 10.0
+  },
+  "antenna_array": {
+    "num_antennas": 6,
+    "wavelength_m": 0.34,
+    "positions": [
+      [0.0, 0.0, 0.0],
+      [0.17, 0.0, 0.0],
+      [0.0, 0.17, 0.0],
+      [0.17, 0.17, 0.0],
+      [0.085, 0.085, 0.17],
+      [0.255, 0.085, 0.17]
+    ]
+  },
+  "target_output": {
+    "include_velocity": true,
+    "include_angle": true,
+    "include_timestamp": true,
+    "report_unrealistic_objects": false,
+    "max_targets_per_device": 20
+  },
+  "signal_processing": {
+    "sample_rate": 6000000,
+    "decimation_factor": 10,
+    "max_samples": 1024,
+    "cfar_guard_cells": 4,
+    "cfar_training_cells": 10,
+    "cfar_threshold_db": 12.0,
+    "music_resolution_deg": 1.0
+  },
+  "tracking": {
+    "ukf_process_noise": [1.0, 0.1, 1.0, 0.1, 1.0, 0.1],
+    "ukf_measurement_noise": [10.0, 0.017, 0.017],
+    "max_track_age_ms": 5000
+  },
+  "trigger_thresholds": {
+    "confidence": 0.6,
+    "min_velocity_kph": 10.0,
+    "altitude_change_m": 5.0,
+    "angle_threshold_deg": 5.0
+  }
+}
